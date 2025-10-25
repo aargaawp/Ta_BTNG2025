@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tugas Akhir</title>
+  </head>
+  <body class="bg-gradient-to-br from-pink-500 via-purple-600 to-blue-600 text-white font-sans min-h-screen flex flex-col">
+ <!-- Navbar -->
+    <nav class="fixed w-full z-50 top-0 left-0 bg-white/10 backdrop-blur-md shadow-lg">
+      <div class="max-w-6xl mx-auto px-6 flex justify-between items-center h-16">
+        <div class="text-2xl font-bold text-pink-300">Agustinus Arga</div>
+        <div class="hidden md:flex space-x-8 text-lg">
+          <a href="#home" class="hover:text-blue-200 transition">Home</a>
+          <a href="#portfolio" class="hover:text-blue-200 transition">Portfolio</a>
+          <a href="#contact" class="hover:text-blue-200 transition">Contact</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-white text-2xl focus:outline-none">☰</button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden bg-white/10 backdrop-blur-lg md:hidden flex flex-col items-center space-y-2 py-4">
+        <a href="#home" class="hover:text-blue-200">Home</a>
+        <a href="#portfolio" class="hover:text-blue-200">Portfolio</a>
+        <a href="#contact" class="hover:text-blue-200">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section id="home" class="flex flex-col md:flex-row justify-center items-center text-center md:text-left min-h-screen px-6 pt-24 gap-10">
+  <div class="md:w-1/2 space-y-6">
+    <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+      Halo, Saya <span class="text-pink-300">Agustinus Arga Wahyu Pamungkas</span>
+    </h1>
+    <p class="text-xl text-blue-100">
+      Berkacamata dan hitam manis, hobi bermain musik dan bermain bola.  
+      Saya seorang mahasiswa Teknik Informatika yang ingin menjadi engineer profesional.
+    </p>
+    <a href="#portfolio" class="inline-block bg-white text-pink-600 font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-pink-200 transition">
+      Lihat Portofolio
+    </a>
+  </div>
+
+      <!-- Gambar Hero -->
+      <div class="md:w-1/2 flex justify-center">
+        <img
+          src="coding-clipart-the-kid-sitting-in-front-of-the-computer_568320_wh1200.png"
+          alt="Ilustrasi Programmer"
+          class="w-80 md:w-96 drop-shadow-2xl"
+        />
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 bg-white/10 backdrop-blur-sm text-center">
+      <h2 class="text-4xl font-bold text-pink-300 mb-10">Portofolio Saya</h2>
+      <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 px-6">
+        <div class="bg-white/20 p-6 rounded-lg shadow-lg hover:shadow-pink-300/40 transition">
+          <h3 class="text-2xl font-semibold mb-2">Toko Online Berbasis Web</h3>
+          <p class="text-blue-100">Website e-commerce sederhana untuk jual beli online.</p>
+        </div>
+        <div class="bg-white/20 p-6 rounded-lg shadow-lg hover:shadow-pink-300/40 transition">
+          <h3 class="text-2xl font-semibold mb-2">Prediksi Cuaca</h3>
+          <p class="text-blue-100">Aplikasi web untuk memantau dan memprediksi cuaca.</p>
+        </div>
+        <div class="bg-white/20 p-6 rounded-lg shadow-lg hover:shadow-pink-300/40 transition">
+          <h3 class="text-2xl font-semibold mb-2">Portal Berita</h3>
+          <p class="text-blue-100">Sistem portal berita online dengan kategori dan pencarian.</p>
+        </div>
+        <div class="bg-white/20 p-6 rounded-lg shadow-lg hover:shadow-pink-300/40 transition">
+          <h3 class="text-2xl font-semibold mb-2">Sistem Absensi Online</h3>
+          <p class="text-blue-100">Aplikasi absensi berbasis web dengan login pengguna.</p>
+        </div>
+        <div class="bg-white/20 p-6 rounded-lg shadow-lg hover:shadow-pink-300/40 transition">
+          <h3 class="text-2xl font-semibold mb-2">Pendaftaran Sekolah Online</h3>
+          <p class="text-blue-100">Sistem pendaftaran siswa baru secara daring.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 text-center px-6">
+      <h2 class="text-4xl font-bold mb-10 text-pink-300">Hubungi Saya</h2>
+      <form class="max-w-lg mx-auto bg-white/20 backdrop-blur-md p-8 rounded-2xl space-y-4 shadow-lg">
+        <input
+          type="text"
+          placeholder="Nama"
+          class="w-full p-3 rounded-lg bg-white/10 border border-white/30 text-white focus:border-pink-300 outline-none"
+        />
+        <input
+          type="email"
+          placeholder="Email"
+          class="w-full p-3 rounded-lg bg-white/10 border border-white/30 text-white focus:border-pink-300 outline-none"
+        />
+        <textarea
+          rows="4"
+          placeholder="Pesan"
+          class="w-full p-3 rounded-lg bg-white/10 border border-white/30 text-white focus:border-pink-300 outline-none"
+        ></textarea>
+        <button class="bg-white text-pink-600 font-semibold px-6 py-3 rounded-full hover:bg-pink-200 transition">
+          Kirim
+        </button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white/10 backdrop-blur-md text-center py-6 text-white/80">
+      <p>© 2025 Agustinus Arga Wahyu Pamungkas. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
